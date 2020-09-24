@@ -1,6 +1,6 @@
 # Welcome to the steamTuuls wiki!
 
-## About: \
+## About: 
 -Author: Sean Mackay \
 -Date originally created: 9/19/2020 <br\>
 
