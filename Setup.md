@@ -16,4 +16,5 @@ linux and Windows in the future.
 4: Run the program using 'python3 main.py' \
 5: Follow the on screen prompts for use. \
 6: For galaxy integration to work, copy the file 'galaxy-2.0.db' from the install directory of GOG Galaxy 2.\
+Place this file in the dataBases folder. \
  Note: -C:\ProgramData\GOG.com\Galaxy\storage\galaxy-2.0.db is the standard path
